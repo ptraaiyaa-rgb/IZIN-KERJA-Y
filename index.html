@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pesan Kecil</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f9f9f9, #eaeaea);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 14px;
+            text-align: center;
+            width: 320px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            animation: muncul 0.6s ease;
+        }
+
+        @keyframes muncul {
+            from { transform: scale(0.9); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        button {
+            margin: 8px;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .ok {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .care {
+            background-color: #2196F3;
+            color: white;
+        }
+
+        #hasil {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h3>Hai kamu 🤍</h3>
+    <p id="text">
+        Aku mau pergi kerja dulu ya.<br>
+        Mohon doanya biar lancar 😊
+    </p>
+
+    <button class="ok" onclick="izin()">Iya hati-hati</button>
+    <button class="care" onclick="respon()">Semangat ya</button>
+
+    <p id="hasil"></p>
+</div>
+
+<script>
+    function izin() {
+        document.getElementById("hasil").innerText =
+            "Makasih 🤍 nanti aku kabarin lagi.";
+    }
+
+    function respon() {
+        document.getElementById("hasil").innerText =
+            "Doanya aku simpan, semangat kerjaku nambah 💪";
+    }
+</script>
+
+</body>
+</html>
